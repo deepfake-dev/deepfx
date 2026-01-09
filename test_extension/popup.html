@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 300px; padding: 15px; font-family: sans-serif; background: #222; color: #fff; }
+    h2 { margin-top: 0; color: #00C851; }
+    .status { padding: 10px; background: #333; border-radius: 5px; margin-bottom: 10px; }
+    button { width: 100%; padding: 10px; background: #444; color: white; border: none; cursor: pointer; }
+    button:hover { background: #555; }
+  </style>
+</head>
+<body>
+  <h2>🛡️ Deepfake Defense</h2>
+  <div class="status">
+    <p>Engine: <strong>CNN-LSTM (20 Frames)</strong></p>
+    <p>Status: <span id="sys-status" style="color: #00C851;">Active</span></p>
+  </div>
+  <button id="reset-btn">Reset Buffer</button>
+  <script src="popup.js"></script>
+</body>
+</html>

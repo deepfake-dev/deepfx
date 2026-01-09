@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { width: 360px; background: #15202b; color: white; font-family: sans-serif; padding: 15px; }
+        .btn { width: 100%; padding: 10px; background: #1d9bf0; border: none; color: white; font-weight: bold; cursor: pointer; border-radius: 9999px; margin-top: 10px; }
+        .btn:disabled { background: #536471; cursor: not-allowed; }
+        .input-box { width: 100%; padding: 8px; margin-bottom: 10px; background: #253341; border: 1px solid #536471; color: white; border-radius: 5px; box-sizing: border-box;}
+        .hidden { display: none; }
+        
+        /* Result Styling */
+        .verdict { text-align: center; font-size: 20px; font-weight: 800; margin: 15px 0; padding: 15px; border-radius: 10px; }
+        .fake { background: rgba(244, 33, 46, 0.2); color: #f4212e; border: 1px solid #f4212e; }
+        .real { background: rgba(0, 186, 124, 0.2); color: #00ba7c; border: 1px solid #00ba7c; }
+
+        /* Evidence Grid */
+        .evidence-title { font-size: 12px; color: #8899a6; text-transform: uppercase; margin-bottom: 5px; font-weight: bold; }
+        .evidence-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+        .evidence-card { background: #192734; border-radius: 8px; overflow: hidden; border: 1px solid #38444d; }
+        .evidence-img { width: 100%; height: 80px; object-fit: cover; display: block; }
+        .evidence-meta { padding: 5px; font-size: 10px; color: #fff; display: flex; justify-content: space-between; }
+        .score-bad { color: #f4212e; font-weight: bold; }
+        
+        .log { font-size: 10px; color: #8899a6; margin-top: 10px; max-height: 80px; overflow-y: auto; font-family: monospace; border-top: 1px solid #38444d; padding-top: 5px; }
+    </style>
+    <script src="ort.min.js"></script>
+</head>
+<body>
+    <h2 style="text-align:center; margin-top:0;">🛡️ Deepfake Scanner</h2>
+
+    <input type="password" id="apiKey" class="input-box" placeholder="Optional: Twitter API Key">
+    <div style="text-align: center; font-size: 10px; color: #8899a6; margin-bottom: 5px;">OR UPLOAD FILE</div>
+    <input type="file" id="videoInput" accept="video/*" style="width: 100%; font-size: 11px;">
+
+    <button id="scanBtn" class="btn">START FORENSIC SCAN</button>
+
+    <div id="results-area" class="hidden">
+        <div id="status" class="verdict"></div>
+        
+        <div id="evidence-panel" class="hidden">
+            <div class="evidence-title">Suspicious Frames Detected</div>
+            <div id="evidence-grid" class="evidence-grid"></div>
+        </div>
+    </div>
+
+    <div id="logs" class="log"></div>
+
+    <video id="hiddenPlayer" class="hidden" muted crossOrigin="anonymous"></video>
+    <canvas id="frameCanvas" class="hidden"></canvas>
+
+    <script src="popup.js"></script>
+</body>
+</html>

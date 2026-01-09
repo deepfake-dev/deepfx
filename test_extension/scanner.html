@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Deepfake Defense Lab</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>🛡️ Deepfake Defense Lab</h1>
+        <div class="status-bar">
+            <span>Engine: <strong>CNN-LSTM (20 Frames)</strong></span>
+            <span id="engine-status" class="badge warning">Loading WASM...</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="upload-zone" id="drop-zone">
+            <input type="file" id="video-upload" accept="video/mp4,video/webm,video/mov" hidden>
+            <div class="icon">📂</div>
+            <h2>Drag & Drop Video or Click to Upload</h2>
+            <p>Processing happens locally. No data leaves your device.</p>
+        </div>
+
+        <div class="video-container" id="video-wrapper" style="display: none;">
+            <video id="main-video" controls playsinline></video>
+            <div id="overlay" class="overlay">WAITING FOR PLAYBACK...</div>
+        </div>
+
+        <div class="metrics-panel" id="metrics" style="display: none;">
+            <div class="card">
+                <h3>Current Sequence</h3>
+                <div id="live-score" class="score">--%</div>
+            </div>
+            <div class="card">
+                <h3>Peak Detection</h3>
+                <div id="peak-score" class="score">--%</div>
+            </div>
+            <div class="card">
+                <h3>Verdict</h3>
+                <div id="verdict-text" class="verdict">ANALYZING</div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="lib/ort.min.js"></script>
+<script src="scanner.js"></script>
+</body>
+</html>

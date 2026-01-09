@@ -1,0 +1,2517 @@
+{
+  "tweets": [
+    {
+      "type": "tweet",
+      "id": "2009247314695618758",
+      "url": "https://x.com/edudzi_/status/2009247314695618758",
+      "twitterUrl": "https://twitter.com/edudzi_/status/2009247314695618758",
+      "text": "Deadass?",
+      "source": "",
+      "retweetCount": 8793,
+      "replyCount": 744,
+      "likeCount": 80814,
+      "quoteCount": 314,
+      "viewCount": 2458279,
+      "createdAt": "Thu Jan 08 12:54:24 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 3543,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009247314695618758",
+      "displayTextRange": [
+        0,
+        8
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "edudzi_",
+        "url": "https://x.com/edudzi_",
+        "twitterUrl": "https://twitter.com/edudzi_",
+        "id": "505848642",
+        "name": "edudzi",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1966497016323665920/_y5ImHM-_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/505848642/1633244463",
+        "description": "Coordinator of Rapid Rupture.",
+        "location": "",
+        "followers": 9163,
+        "following": 814,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Mon Feb 27 13:28:29 +0000 2012",
+        "entities": {
+          "description": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 13021,
+        "statusesCount": 201827,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1293972955635027969"
+        ],
+        "profile_bio": {
+          "description": "Coordinator of Rapid Rupture.",
+          "entities": {
+            "description": {}
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {},
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": true,
+      "isConversationControlled": false,
+      "quoted_tweet": {
+        "type": "tweet",
+        "id": "2008689920853111165",
+        "url": "https://x.com/DailyLoud/status/2008689920853111165",
+        "twitterUrl": "https://twitter.com/DailyLoud/status/2008689920853111165",
+        "text": "Plastic surgeons across the United States are now using \"purified fat\" from dead bodies for cosmetic procedures, including BBLs.\n https://t.co/CEDHDiaFF7",
+        "source": "",
+        "retweetCount": 841,
+        "replyCount": 799,
+        "likeCount": 3507,
+        "quoteCount": 1454,
+        "viewCount": 3692056,
+        "createdAt": "Tue Jan 06 23:59:31 +0000 2026",
+        "lang": "en",
+        "bookmarkCount": 1493,
+        "isReply": false,
+        "inReplyToId": "",
+        "conversationId": "2008689920853111165",
+        "displayTextRange": [
+          0,
+          153
+        ],
+        "inReplyToUserId": "",
+        "inReplyToUsername": "",
+        "isPinned": false,
+        "author": {
+          "type": "user",
+          "userName": "DailyLoud",
+          "url": "https://x.com/DailyLoud",
+          "twitterUrl": "https://twitter.com/DailyLoud",
+          "id": "452540168",
+          "name": "Daily Loud",
+          "isVerified": false,
+          "isBlueVerified": true,
+          "verifiedType": null,
+          "profilePicture": "https://pbs.twimg.com/profile_images/1907818020245794816/Xhm36eAp_normal.jpg",
+          "coverPicture": "https://pbs.twimg.com/profile_banners/452540168/1547761818",
+          "description": "#1 Source For Hip-Hop/Viral News Across The Planet | Follow Us Now & Stay Updated | For Business Or Promo TheDailyLoud@gmail.com | Turn On Notifications \ud83d\udd25\ud83d\udd14",
+          "location": "FOLLOW INSTAGRAM \ud83d\udc49",
+          "followers": 3745912,
+          "following": 171923,
+          "status": "",
+          "canDm": true,
+          "canMediaTag": true,
+          "createdAt": "Sun Jan 01 23:59:57 +0000 2012",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "instagram.com/daily_loud",
+                  "expanded_url": "http://instagram.com/daily_loud",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/Yppy1rp5Z5"
+                }
+              ]
+            }
+          },
+          "fastFollowersCount": 0,
+          "favouritesCount": 0,
+          "hasCustomTimelines": true,
+          "isTranslator": false,
+          "mediaCount": 50241,
+          "statusesCount": 111802,
+          "withheldInCountries": [],
+          "affiliatesHighlightedLabel": {},
+          "possiblySensitive": false,
+          "pinnedTweetIds": [],
+          "profile_bio": {
+            "description": "#1 Source For Hip-Hop/Viral News Across The Planet | Follow Us Now & Stay Updated | For Business Or Promo TheDailyLoud@gmail.com | Turn On Notifications \ud83d\udd25\ud83d\udd14",
+            "entities": {
+              "description": {},
+              "url": {
+                "urls": [
+                  {
+                    "display_url": "instagram.com/daily_loud",
+                    "expanded_url": "http://instagram.com/daily_loud",
+                    "indices": [
+                      0,
+                      23
+                    ],
+                    "url": "https://t.co/Yppy1rp5Z5"
+                  }
+                ]
+              }
+            },
+            "withheld_in_countries": []
+          },
+          "isAutomated": false,
+          "automatedBy": null
+        },
+        "extendedEntities": {
+          "media": [
+            {
+              "additional_media_info": {
+                "monetizable": false,
+                "source_user": {
+                  "user_results": {
+                    "rest_id": "890061634181373952",
+                    "result": {
+                      "__typename": "User",
+                      "action_counts": {
+                        "favorites_count": 12149
+                      },
+                      "avatar": {
+                        "image_url": "https://pbs.twimg.com/profile_images/1325087660428447746/4DL2iq76_normal.jpg"
+                      },
+                      "banner": {
+                        "image_url": "https://pbs.twimg.com/profile_banners/890061634181373952/1613522799"
+                      },
+                      "core": {
+                        "created_at": "Wed Jul 26 04:10:04 +0000 2017",
+                        "name": "Collin Rugg",
+                        "screen_name": "CollinRugg"
+                      },
+                      "dm_permissions": {
+                        "can_dm": true
+                      },
+                      "exclusive_tweet_following": false,
+                      "identity_profile_labels_highlighted_label": {},
+                      "location": {
+                        "location": "United States"
+                      },
+                      "media_permissions": {
+                        "can_media_tag": false
+                      },
+                      "notifications_settings": {},
+                      "pinned_items": {
+                        "tweet_ids_str": [
+                          "1965879334322987478"
+                        ]
+                      },
+                      "privacy": {},
+                      "private_super_following": false,
+                      "profile_bio": {
+                        "description": "Co-Owner of Trending Politics | Investor | American \ud83c\uddfa\ud83c\uddf8",
+                        "entities": {
+                          "description": {},
+                          "url": {
+                            "urls": [
+                              {
+                                "display_url": "trendingpoliticsnews.com",
+                                "expanded_url": "https://trendingpoliticsnews.com",
+                                "indices": [
+                                  0,
+                                  23
+                                ],
+                                "url": "https://t.co/MbpH1fNere"
+                              }
+                            ]
+                          }
+                        },
+                        "withheld_in_countries": []
+                      },
+                      "profile_metadata": {
+                        "profile_interstitial_type": "",
+                        "profile_link_color": "1DA1F2"
+                      },
+                      "profile_translation": {
+                        "translator_type_enum": "None"
+                      },
+                      "properties": {
+                        "has_extended_profile": true
+                      },
+                      "relationship_counts": {
+                        "followers": 2001529,
+                        "following": 817
+                      },
+                      "relationship_perspectives": {},
+                      "rest_id": "890061634181373952",
+                      "super_follow_eligible": true,
+                      "super_followed_by": false,
+                      "super_following": false,
+                      "tweet_counts": {
+                        "media_tweets": 10887,
+                        "tweets": 33909
+                      },
+                      "website": {
+                        "url": "https://t.co/MbpH1fNere"
+                      },
+                      "verification": {
+                        "is_blue_verified": true
+                      }
+                    }
+                  }
+                }
+              },
+              "allow_download_status": {
+                "allow_download": true
+              },
+              "display_url": "pic.twitter.com/CEDHDiaFF7",
+              "expanded_url": "https://x.com/CollinRugg/status/2008593072700174736/video/1",
+              "ext_media_availability": {
+                "status": "Available"
+              },
+              "id_str": "2008592423761702912",
+              "indices": [
+                130,
+                153
+              ],
+              "media_key": "13_2008592423761702912",
+              "media_results": {
+                "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvf9Crc23AAAAA=",
+                "result": {
+                  "__typename": "ApiMedia",
+                  "id": "QXBpTWVkaWE6DAAECgABG9/0KtzbcAAAAA==",
+                  "media_key": "13_2008592423761702912"
+                }
+              },
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2008592423761702912/img/IFSxaooKB0OjZZMk.jpg",
+              "original_info": {
+                "focus_rects": [],
+                "height": 1080,
+                "width": 1080
+              },
+              "sizes": {
+                "large": {
+                  "h": 1080,
+                  "w": 1080
+                }
+              },
+              "source_status_id_str": "2008593072700174736",
+              "source_user_id_str": "890061634181373952",
+              "type": "video",
+              "url": "https://t.co/CEDHDiaFF7",
+              "video_info": {
+                "aspect_ratio": [
+                  1,
+                  1
+                ],
+                "duration_millis": 39766,
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/2008592423761702912/pl/bDGjKAtCDjmXxZuK.m3u8?tag=21&v=14e"
+                  },
+                  {
+                    "bitrate": 432000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2008592423761702912/vid/avc1/320x320/HF--aC74bHL6aaPX.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2008592423761702912/vid/avc1/540x540/YCVU9QRViWByos5w.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 1280000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2008592423761702912/vid/avc1/720x720/10668PvplULn559g.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 8768000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2008592423761702912/vid/avc1/1080x1080/ySuPZzAHXREYvqBF.mp4?tag=21"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "card": null,
+        "place": {},
+        "entities": {},
+        "isRetweet": false,
+        "isQuote": false,
+        "isConversationControlled": false,
+        "quoted_tweet": null,
+        "retweeted_tweet": null,
+        "isLimitedReply": false,
+        "communityInfo": null
+      },
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009378212594503817",
+      "url": "https://x.com/newswatchplusph/status/2009378212594503817",
+      "twitterUrl": "https://twitter.com/newswatchplusph/status/2009378212594503817",
+      "text": "\u2018AYAW BUMABA KAHIT PAHIRAP NA SA BAYAN\u2019\n\nWATCH: In his homily for the Misa Mayor, Balanga, Bataan Bishop Rufino Sescon Jr. took a swipe at people refusing to step down despite committing wrongdoings and making the country suffer.\n\nThis year\u2019s theme for #Traslacion2026 is \u201cDapat Siyang Tumaas at ako Nama\u2019y Bumaba.\u201d\n\n\u201cMga kapatid, matuto tayo kay Hesus Nazareno na bumaba nang kusa alang-alang sa pag-ibig,\u201d Sescon said.\n\n\ud83c\udfa5Quiapo Church via TV Maria/Facebook",
+      "source": "",
+      "retweetCount": 70,
+      "replyCount": 12,
+      "likeCount": 367,
+      "quoteCount": 4,
+      "viewCount": 19116,
+      "createdAt": "Thu Jan 08 21:34:32 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 7,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009378212594503817",
+      "displayTextRange": [
+        0,
+        303
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "newswatchplusph",
+        "url": "https://x.com/newswatchplusph",
+        "twitterUrl": "https://twitter.com/newswatchplusph",
+        "id": "2811559122",
+        "name": "NewsWatch Plus PH",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1886646668541747203/cfuXSCAM_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/2811559122/1753864423",
+        "description": "News and narratives that matter.",
+        "location": "Philippines",
+        "followers": 1963948,
+        "following": 220,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": false,
+        "createdAt": "Mon Sep 15 16:27:24 +0000 2014",
+        "entities": {
+          "description": {},
+          "url": {
+            "urls": [
+              {
+                "display_url": "newswatchplus.ph",
+                "expanded_url": "https://www.newswatchplus.ph/",
+                "indices": [
+                  0,
+                  23
+                ],
+                "url": "https://t.co/ZsWNLKN8wt"
+              }
+            ]
+          }
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 266344,
+        "statusesCount": 708762,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "News and narratives that matter.",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "newswatchplus.ph",
+                  "expanded_url": "https://www.newswatchplus.ph/",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/ZsWNLKN8wt"
+                }
+              ]
+            }
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.twitter.com/ut5wvSYi1J",
+            "expanded_url": "https://twitter.com/newswatchplusph/status/2009378212594503817/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2009378039768162304",
+            "indices": [
+              304,
+              327
+            ],
+            "media_key": "13_2009378039768162304",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvivq5X2iAAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG+K+rlfaIAAAAA==",
+                "media_key": "13_2009378039768162304"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2009378039768162304/img/PQK3DdNtPzC0aDF2.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 460,
+              "width": 828
+            },
+            "sizes": {
+              "large": {
+                "h": 460,
+                "w": 828
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/ut5wvSYi1J",
+            "video_info": {
+              "aspect_ratio": [
+                9,
+                5
+              ],
+              "duration_millis": 44993,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2009378039768162304/pl/jp3y1co0QAIjQG7C.m3u8?tag=21&v=47f"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009378039768162304/vid/avc1/484x270/BJvW3VcNspzKEcnK.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009378039768162304/vid/avc1/828x460/D8qydil5T7a2-q4j.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {
+        "hashtags": [
+          {
+            "indices": [
+              253,
+              268
+            ],
+            "text": "Traslacion2026"
+          }
+        ]
+      },
+      "isRetweet": false,
+      "isQuote": false,
+      "isConversationControlled": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009313997183439238",
+      "url": "https://x.com/RpsAgainstTrump/status/2009313997183439238",
+      "twitterUrl": "https://twitter.com/RpsAgainstTrump/status/2009313997183439238",
+      "text": "\ud83d\udea8BREAKING: In a major blow to Donald Trump, the Senate voted 52\u201347 to advance a resolution that would bar the president from taking further military action in Venezuela without congressional approval.\n\nRepublican Sens. Paul, Hawley, Murkowski, Collins, and Young supported the measure, along with all Democrats.",
+      "source": "",
+      "retweetCount": 10780,
+      "replyCount": 2045,
+      "likeCount": 70495,
+      "quoteCount": 793,
+      "viewCount": 2822551,
+      "createdAt": "Thu Jan 08 17:19:22 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 2372,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009313997183439238",
+      "displayTextRange": [
+        0,
+        301
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "RpsAgainstTrump",
+        "url": "https://x.com/RpsAgainstTrump",
+        "twitterUrl": "https://twitter.com/RpsAgainstTrump",
+        "id": "1221462414744596483",
+        "name": "Republicans against Trump",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1552023520347099136/tIGoFfQt_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1221462414744596483/1675139829",
+        "description": "Pro-democracy conservatives Republicans fighting Trump & Trumpism.",
+        "location": "United States",
+        "followers": 986476,
+        "following": 4945,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Sun Jan 26 15:58:45 +0000 2020",
+        "entities": {
+          "description": {},
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/republicansaga\u2026",
+                "expanded_url": "https://www.instagram.com/republicansagainsttrump/profilecard/?igsh=MXM4OGZ0cHRiOGdmMg==",
+                "indices": [
+                  0,
+                  23
+                ],
+                "url": "https://t.co/T5WLe2N06i"
+              }
+            ]
+          }
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 30673,
+        "statusesCount": 132581,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2009307513968021900"
+        ],
+        "profile_bio": {
+          "description": "Pro-democracy conservatives Republicans fighting Trump & Trumpism.",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "instagram.com/republicansaga\u2026",
+                  "expanded_url": "https://www.instagram.com/republicansagainsttrump/profilecard/?igsh=MXM4OGZ0cHRiOGdmMg==",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/T5WLe2N06i"
+                }
+              ]
+            }
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.twitter.com/47hSxoqvFS",
+            "expanded_url": "https://twitter.com/RpsAgainstTrump/status/2009313997183439238/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2009313905223344131",
+            "indices": [
+              302,
+              325
+            ],
+            "media_key": "13_2009313905223344131",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvihFnbFyADAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG+KEWdsXIAMAAA==",
+                "media_key": "13_2009313905223344131"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2009313905223344131/img/T8cWz_fo-vr-_PpV.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1280
+            },
+            "sizes": {
+              "large": {
+                "h": 720,
+                "w": 1280
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/47hSxoqvFS",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 13032,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2009313905223344131/pl/QaWB806BZHrhO0f-.m3u8?tag=21&v=e61"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009313905223344131/vid/avc1/480x270/_HPEac3-GtynvA6G.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009313905223344131/vid/avc1/640x360/o5pbcvWcXrhANGHg.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009313905223344131/vid/avc1/1280x720/ghDV7Y9i9YWr6u4p.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": false,
+      "isConversationControlled": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009477519951688127",
+      "url": "https://x.com/esqpur/status/2009477519951688127",
+      "twitterUrl": "https://twitter.com/esqpur/status/2009477519951688127",
+      "text": "Lunar-Crystallize reaction test (early access) https://t.co/oBRYiwhZel",
+      "source": "",
+      "retweetCount": 2,
+      "replyCount": 3,
+      "likeCount": 67,
+      "quoteCount": 3,
+      "viewCount": 2512,
+      "createdAt": "Fri Jan 09 04:09:09 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 2,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009477519951688127",
+      "displayTextRange": [
+        0,
+        46
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "esqpur",
+        "url": "https://x.com/esqpur",
+        "twitterUrl": "https://twitter.com/esqpur",
+        "id": "918632546",
+        "name": "Engineering Plastics",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1982076628608921600/EK3DWGc0_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/918632546/1758828600",
+        "description": "esqpur / Engineering Plastics on YT",
+        "location": "",
+        "followers": 4065,
+        "following": 44,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Thu Nov 01 09:35:15 +0000 2012",
+        "entities": {
+          "description": {},
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@esqpur",
+                "expanded_url": "https://www.youtube.com/@esqpur",
+                "indices": [
+                  0,
+                  23
+                ],
+                "url": "https://t.co/qOBDhWKpTH"
+              }
+            ]
+          }
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 274,
+        "statusesCount": 426,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "esqpur / Engineering Plastics on YT",
+          "entities": {
+            "description": {},
+            "url": {
+              "urls": [
+                {
+                  "display_url": "youtube.com/@esqpur",
+                  "expanded_url": "https://www.youtube.com/@esqpur",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/qOBDhWKpTH"
+                }
+              ]
+            }
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.twitter.com/oBRYiwhZel",
+            "expanded_url": "https://twitter.com/esqpur/status/2009477519951688127/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2009477382898638848",
+            "indices": [
+              47,
+              70
+            ],
+            "media_key": "13_2009477382898638848",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvjGQh32uAAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG+MZCHfa4AAAAA==",
+                "media_key": "13_2009477382898638848"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2009477382898638848/img/JOc9yp8oCCEUlkMk.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1114,
+              "width": 1080
+            },
+            "sizes": {
+              "large": {
+                "h": 1114,
+                "w": 1080
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/oBRYiwhZel",
+            "video_info": {
+              "aspect_ratio": [
+                540,
+                557
+              ],
+              "duration_millis": 24066,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2009477382898638848/pl/IMxzXEdKW2YGn9y8.m3u8?tag=21&v=cfc"
+                },
+                {
+                  "bitrate": 632000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009477382898638848/vid/avc1/320x330/XbB6CBmamZW7FwBP.mp4?tag=21"
+                },
+                {
+                  "bitrate": 950000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009477382898638848/vid/avc1/480x494/lGHg2yLLRoyAs6ZR.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009477382898638848/vid/avc1/720x742/qUj7mlvEratggQPi.mp4?tag=21"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009477382898638848/vid/avc1/1080x1114/_ET4CosoqtiPM6m_.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": false,
+      "isConversationControlled": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009183301446373427",
+      "url": "https://x.com/CarlZha/status/2009183301446373427",
+      "twitterUrl": "https://twitter.com/CarlZha/status/2009183301446373427",
+      "text": "Chinese people on Weibo thought this is AI because they couldn't believe that a US President would actually do this in public:\nhttps://t.co/co7Age7z9D",
+      "source": "",
+      "retweetCount": 5988,
+      "replyCount": 423,
+      "likeCount": 96571,
+      "quoteCount": 355,
+      "viewCount": 4083918,
+      "createdAt": "Thu Jan 08 08:40:02 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 8822,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009183301446373427",
+      "displayTextRange": [
+        0,
+        150
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "CarlZha",
+        "url": "https://x.com/CarlZha",
+        "twitterUrl": "https://twitter.com/CarlZha",
+        "id": "65172298",
+        "name": "Carl Zha",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1317753108794023939/CW5wFr5T_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/65172298/1595093699",
+        "description": "Host Silk & Steel Podcast on China, history, culture, politics @SteelSilkn, carlzhapodcast@gmail.com wife:@BaliEarthSoul",
+        "location": "Bali, Indonesia",
+        "followers": 197956,
+        "following": 872,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Wed Aug 12 21:47:47 +0000 2009",
+        "entities": {
+          "description": {
+            "user_mentions": [
+              {
+                "id_str": "0",
+                "indices": [
+                  63,
+                  74
+                ],
+                "name": "",
+                "screen_name": "SteelSilkn"
+              },
+              {
+                "id_str": "0",
+                "indices": [
+                  106,
+                  120
+                ],
+                "name": "",
+                "screen_name": "BaliEarthSoul"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@CarlZha",
+                "expanded_url": "https://www.youtube.com/@CarlZha",
+                "indices": [
+                  0,
+                  23
+                ],
+                "url": "https://t.co/SbFRIRGlne"
+              }
+            ]
+          }
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 25062,
+        "statusesCount": 75093,
+        "withheldInCountries": [
+          "IN"
+        ],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1317735546295263233"
+        ],
+        "profile_bio": {
+          "description": "Host Silk & Steel Podcast on China, history, culture, politics @SteelSilkn, carlzhapodcast@gmail.com wife:@BaliEarthSoul",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "0",
+                  "indices": [
+                    63,
+                    74
+                  ],
+                  "name": "",
+                  "screen_name": "SteelSilkn"
+                },
+                {
+                  "id_str": "0",
+                  "indices": [
+                    106,
+                    120
+                  ],
+                  "name": "",
+                  "screen_name": "BaliEarthSoul"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "youtube.com/@CarlZha",
+                  "expanded_url": "https://www.youtube.com/@CarlZha",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/SbFRIRGlne"
+                }
+              ]
+            }
+          },
+          "withheld_in_countries": [
+            "IN"
+          ]
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false,
+              "source_user": {
+                "user_results": {
+                  "rest_id": "3247652319",
+                  "result": {
+                    "__typename": "User",
+                    "action_counts": {
+                      "favorites_count": 26
+                    },
+                    "avatar": {
+                      "image_url": "https://pbs.twimg.com/profile_images/1942576646457868288/gOMYVVRf_normal.jpg"
+                    },
+                    "banner": {
+                      "image_url": "https://pbs.twimg.com/profile_banners/3247652319/1710871366"
+                    },
+                    "core": {
+                      "created_at": "Tue May 12 11:23:40 +0000 2015",
+                      "name": "Clash Report",
+                      "screen_name": "clashreport"
+                    },
+                    "dm_permissions": {
+                      "can_dm": true
+                    },
+                    "exclusive_tweet_following": false,
+                    "identity_profile_labels_highlighted_label": {},
+                    "location": {
+                      "location": ""
+                    },
+                    "media_permissions": {
+                      "can_media_tag": false
+                    },
+                    "notifications_settings": {},
+                    "pinned_items": {
+                      "tweet_ids_str": [
+                        "2008237171925540936"
+                      ]
+                    },
+                    "privacy": {},
+                    "private_super_following": false,
+                    "profile_bio": {
+                      "description": "Breaking news, reports, and opinions from ongoing clashes of the world. English | T\u00fcrk\u00e7e | \u0639\u0631\u0628\u064a",
+                      "entities": {
+                        "description": {},
+                        "url": {
+                          "urls": [
+                            {
+                              "display_url": "clashreport.com",
+                              "expanded_url": "https://clashreport.com/",
+                              "indices": [
+                                0,
+                                23
+                              ],
+                              "url": "https://t.co/6Wod25T4EZ"
+                            }
+                          ]
+                        }
+                      },
+                      "withheld_in_countries": []
+                    },
+                    "profile_metadata": {
+                      "profile_interstitial_type": "",
+                      "profile_link_color": "1DA1F2"
+                    },
+                    "profile_translation": {
+                      "translator_type_enum": "None"
+                    },
+                    "properties": {
+                      "has_extended_profile": false
+                    },
+                    "relationship_counts": {
+                      "followers": 676429,
+                      "following": 2
+                    },
+                    "relationship_perspectives": {},
+                    "rest_id": "3247652319",
+                    "super_follow_eligible": false,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "tweet_counts": {
+                      "media_tweets": 44465,
+                      "tweets": 64681
+                    },
+                    "website": {
+                      "url": "https://t.co/6Wod25T4EZ"
+                    },
+                    "verification": {
+                      "is_blue_verified": true
+                    }
+                  }
+                }
+              }
+            },
+            "display_url": "pic.twitter.com/co7Age7z9D",
+            "expanded_url": "https://x.com/clashreport/status/2008565274199679225/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2008565208969576448",
+            "indices": [
+              127,
+              150
+            ],
+            "media_key": "13_2008565208969576448",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvf22ps1wAAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG9/bamzXAAAAAA==",
+                "media_key": "13_2008565208969576448"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2008565208969576448/img/iduehaykgUEs_7B6.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 1080,
+              "width": 1920
+            },
+            "sizes": {
+              "large": {
+                "h": 1080,
+                "w": 1920
+              }
+            },
+            "source_status_id_str": "2008565274199679225",
+            "source_user_id_str": "3247652319",
+            "type": "video",
+            "url": "https://t.co/co7Age7z9D",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 12133,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2008565208969576448/pl/KKzyN71tqKaeiDor.m3u8?tag=21&v=cfc"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2008565208969576448/vid/avc1/480x270/Ec-YVzvtbGALeNje.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2008565208969576448/vid/avc1/640x360/DorcUYmY7rkIv6EC.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2008565208969576448/vid/avc1/1280x720/YdYFwUiU66bGI4WT.mp4?tag=21"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2008565208969576448/vid/avc1/1920x1080/V-F2eo4fmGkuJbiG.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": true,
+      "isConversationControlled": false,
+      "quoted_tweet": {
+        "type": "tweet",
+        "id": "2008565918948094358",
+        "url": "https://x.com/RapidResponse47/status/2008565918948094358",
+        "twitterUrl": "https://twitter.com/RapidResponse47/status/2008565918948094358",
+        "text": ".@POTUS on his imitation of \"trans athletes\" in women's sports: \"My wife HATES when I do this.\"\n\n\ud83e\udd23\ud83e\udd23\ud83e\udd23 https://t.co/nTTzj8ZfMd",
+        "source": "",
+        "retweetCount": 2264,
+        "replyCount": 744,
+        "likeCount": 22210,
+        "quoteCount": 764,
+        "viewCount": 6241555,
+        "createdAt": "Tue Jan 06 15:46:47 +0000 2026",
+        "lang": "en",
+        "bookmarkCount": 7357,
+        "isReply": false,
+        "inReplyToId": "",
+        "conversationId": "2008565918948094358",
+        "displayTextRange": [
+          0,
+          100
+        ],
+        "inReplyToUserId": "",
+        "inReplyToUsername": "",
+        "isPinned": false,
+        "author": {
+          "type": "user",
+          "userName": "RapidResponse47",
+          "url": "https://x.com/RapidResponse47",
+          "twitterUrl": "https://twitter.com/RapidResponse47",
+          "id": "1881451105454002176",
+          "name": "Rapid Response 47",
+          "isVerified": false,
+          "isBlueVerified": true,
+          "verifiedType": "Government",
+          "profilePicture": "https://pbs.twimg.com/profile_images/1883970867215876096/HK4lwY1m_normal.jpg",
+          "coverPicture": "https://pbs.twimg.com/profile_banners/1881451105454002176/1748989837",
+          "description": "Official White House Rapid Response account. Supporting @POTUS's America First agenda and holding the Fake News accountable. MAGA!",
+          "location": "\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8",
+          "followers": 1351559,
+          "following": 60,
+          "status": "",
+          "canDm": false,
+          "canMediaTag": true,
+          "createdAt": "Mon Jan 20 21:18:05 +0000 2025",
+          "entities": {
+            "description": {
+              "user_mentions": [
+                {
+                  "id_str": "0",
+                  "indices": [
+                    56,
+                    62
+                  ],
+                  "name": "",
+                  "screen_name": "POTUS"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "wh.gov",
+                  "expanded_url": "http://wh.gov",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/8qhSUMpp7C"
+                }
+              ]
+            }
+          },
+          "fastFollowersCount": 0,
+          "favouritesCount": 0,
+          "hasCustomTimelines": true,
+          "isTranslator": false,
+          "mediaCount": 13111,
+          "statusesCount": 20479,
+          "withheldInCountries": [],
+          "affiliatesHighlightedLabel": {},
+          "possiblySensitive": false,
+          "pinnedTweetIds": [
+            "2007456472519590011"
+          ],
+          "profile_bio": {
+            "description": "Official White House Rapid Response account. Supporting @POTUS's America First agenda and holding the Fake News accountable. MAGA!",
+            "entities": {
+              "description": {
+                "user_mentions": [
+                  {
+                    "id_str": "0",
+                    "indices": [
+                      56,
+                      62
+                    ],
+                    "name": "",
+                    "screen_name": "POTUS"
+                  }
+                ]
+              },
+              "url": {
+                "urls": [
+                  {
+                    "display_url": "wh.gov",
+                    "expanded_url": "http://wh.gov",
+                    "indices": [
+                      0,
+                      23
+                    ],
+                    "url": "https://t.co/8qhSUMpp7C"
+                  }
+                ]
+              }
+            },
+            "withheld_in_countries": []
+          },
+          "isAutomated": false,
+          "automatedBy": null
+        },
+        "extendedEntities": {
+          "media": [
+            {
+              "additional_media_info": {
+                "monetizable": false
+              },
+              "display_url": "pic.twitter.com/nTTzj8ZfMd",
+              "expanded_url": "https://twitter.com/RapidResponse47/status/2008565918948094358/video/1",
+              "ext_media_availability": {
+                "status": "Available"
+              },
+              "id_str": "2008565432924377089",
+              "indices": [
+                101,
+                124
+              ],
+              "media_key": "13_2008565432924377089",
+              "media_results": {
+                "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvf256RlhABAAA=",
+                "result": {
+                  "__typename": "ApiMedia",
+                  "id": "QXBpTWVkaWE6DAAECgABG9/bnpGWEAEAAA==",
+                  "media_key": "13_2008565432924377089"
+                }
+              },
+              "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2008565432924377089/img/cwN0BqE4OHU96h8f.jpg",
+              "original_info": {
+                "focus_rects": [],
+                "height": 720,
+                "width": 1280
+              },
+              "sizes": {
+                "large": {
+                  "h": 720,
+                  "w": 1280
+                }
+              },
+              "type": "video",
+              "url": "https://t.co/nTTzj8ZfMd",
+              "video_info": {
+                "aspect_ratio": [
+                  16,
+                  9
+                ],
+                "duration_millis": 119489,
+                "variants": [
+                  {
+                    "content_type": "application/x-mpegURL",
+                    "url": "https://video.twimg.com/amplify_video/2008565432924377089/pl/MrWmtctVJCU8V-px.m3u8?tag=21&v=32b"
+                  },
+                  {
+                    "bitrate": 256000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2008565432924377089/vid/avc1/480x270/F1SFRrKQ46yGrxor.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 832000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2008565432924377089/vid/avc1/640x360/f5YMB6P0KMR_054u.mp4?tag=21"
+                  },
+                  {
+                    "bitrate": 2176000,
+                    "content_type": "video/mp4",
+                    "url": "https://video.twimg.com/amplify_video/2008565432924377089/vid/avc1/1280x720/9SyCxaaDuGeKLcyQ.mp4?tag=21"
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        "card": null,
+        "place": {},
+        "entities": {
+          "user_mentions": [
+            {
+              "id_str": "1879650942410481666",
+              "indices": [
+                1,
+                7
+              ],
+              "name": "President Donald J. Trump",
+              "screen_name": "POTUS"
+            }
+          ]
+        },
+        "isRetweet": false,
+        "isQuote": false,
+        "isConversationControlled": false,
+        "quoted_tweet": null,
+        "retweeted_tweet": null,
+        "isLimitedReply": false,
+        "communityInfo": null
+      },
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009157111201346027",
+      "url": "https://x.com/sciencegirl/status/2009157111201346027",
+      "twitterUrl": "https://twitter.com/sciencegirl/status/2009157111201346027",
+      "text": "In Budapest, there is a fountain that looks like an open book. At regular intervals, a sheet of water curves to one side to give the illusion of a page being turned\n\n https://t.co/JP7Brg3tmL",
+      "source": "",
+      "retweetCount": 3912,
+      "replyCount": 411,
+      "likeCount": 51979,
+      "quoteCount": 217,
+      "viewCount": 2540160,
+      "createdAt": "Thu Jan 08 06:55:58 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 3461,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009157111201346027",
+      "displayTextRange": [
+        0,
+        190
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "sciencegirl",
+        "url": "https://x.com/sciencegirl",
+        "twitterUrl": "https://twitter.com/sciencegirl",
+        "id": "1179892477714718721",
+        "name": "Science girl",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1504867101923762178/gfZgsqoL_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1179892477714718721/1589400385",
+        "description": "science in context, art history and some puzzles to solve",
+        "location": "Earth ",
+        "followers": 4964013,
+        "following": 5771,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Thu Oct 03 22:54:31 +0000 2019",
+        "entities": {
+          "description": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 62733,
+        "statusesCount": 95970,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2009157111201346027"
+        ],
+        "profile_bio": {
+          "description": "science in context, art history and some puzzles to solve",
+          "entities": {
+            "description": {}
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false,
+              "source_user": {
+                "user_results": {
+                  "rest_id": "1757101213466673152",
+                  "result": {
+                    "__typename": "User",
+                    "action_counts": {
+                      "favorites_count": 46606
+                    },
+                    "avatar": {
+                      "image_url": "https://pbs.twimg.com/profile_images/1757104283898494976/rOJ3z3BE_normal.jpg"
+                    },
+                    "banner": {
+                      "image_url": "https://pbs.twimg.com/profile_banners/1757101213466673152/1708768083"
+                    },
+                    "core": {
+                      "created_at": "Mon Feb 12 17:56:12 +0000 2024",
+                      "name": "Potato",
+                      "screen_name": "MrLaalpotato"
+                    },
+                    "dm_permissions": {
+                      "can_dm": false
+                    },
+                    "exclusive_tweet_following": false,
+                    "identity_profile_labels_highlighted_label": {},
+                    "location": {
+                      "location": "Earth"
+                    },
+                    "media_permissions": {
+                      "can_media_tag": true
+                    },
+                    "notifications_settings": {},
+                    "pinned_items": {
+                      "tweet_ids_str": [
+                        "2009171356924231942"
+                      ]
+                    },
+                    "privacy": {},
+                    "private_super_following": false,
+                    "profile_bio": {
+                      "description": "Animals,Diverse,Nature,Science and engaging content sparking curiosity and connections.\n \n#Curiosity\u27a1\ufe0f\n\nNo Copyright intended-DM for credit/removal",
+                      "entities": {
+                        "description": {
+                          "hashtags": [
+                            {
+                              "indices": [
+                                90,
+                                100
+                              ],
+                              "text": "Curiosity"
+                            }
+                          ]
+                        }
+                      },
+                      "withheld_in_countries": []
+                    },
+                    "profile_metadata": {
+                      "profile_interstitial_type": "",
+                      "profile_link_color": "1DA1F2"
+                    },
+                    "profile_translation": {
+                      "translator_type_enum": "None"
+                    },
+                    "properties": {
+                      "has_extended_profile": true
+                    },
+                    "relationship_counts": {
+                      "followers": 20103,
+                      "following": 50
+                    },
+                    "relationship_perspectives": {},
+                    "rest_id": "1757101213466673152",
+                    "super_follow_eligible": true,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "tweet_counts": {
+                      "media_tweets": 33568,
+                      "tweets": 46064
+                    },
+                    "website": {
+                      "url": ""
+                    },
+                    "verification": {
+                      "is_blue_verified": true
+                    }
+                  }
+                }
+              }
+            },
+            "display_url": "pic.twitter.com/JP7Brg3tmL",
+            "expanded_url": "https://x.com/MrLaalpotato/status/2009156154929369467/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2009155756101341185",
+            "indices": [
+              167,
+              190
+            ],
+            "media_key": "13_2009155756101341185",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvh9IPk2hABAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG+H0g+TaEAEAAA==",
+                "media_key": "13_2009155756101341185"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2009155756101341185/img/emxTlkrDpYyWC6qN.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 540,
+              "width": 960
+            },
+            "sizes": {
+              "large": {
+                "h": 540,
+                "w": 960
+              }
+            },
+            "source_status_id_str": "2009156154929369467",
+            "source_user_id_str": "1757101213466673152",
+            "type": "video",
+            "url": "https://t.co/JP7Brg3tmL",
+            "video_info": {
+              "aspect_ratio": [
+                16,
+                9
+              ],
+              "duration_millis": 13096,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2009155756101341185/pl/I32RrkVxN_stTNXu.m3u8?tag=21&v=cfc"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009155756101341185/vid/avc1/480x270/6IRLQFy260Q2Dwyf.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009155756101341185/vid/avc1/640x360/DdyodFha41zbX1HD.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009155756101341185/vid/avc1/960x540/SI3ibafUfDtoM5lD.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": false,
+      "isConversationControlled": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009296360525169150",
+      "url": "https://x.com/explaninglilnax/status/2009296360525169150",
+      "twitterUrl": "https://twitter.com/explaninglilnax/status/2009296360525169150",
+      "text": "Mfers will see this scene and still try to conclude everything around her life revolves around Traveler\n\nhttps://t.co/nxGlqqAMwJ",
+      "source": "",
+      "retweetCount": 108,
+      "replyCount": 22,
+      "likeCount": 1533,
+      "quoteCount": 6,
+      "viewCount": 40045,
+      "createdAt": "Thu Jan 08 16:09:17 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 102,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009296360525169150",
+      "displayTextRange": [
+        0,
+        128
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "explaninglilnax",
+        "url": "https://x.com/explaninglilnax",
+        "twitterUrl": "https://twitter.com/explaninglilnax",
+        "id": "1455937224613187587",
+        "name": "nightskin is a stantwt reject",
+        "isVerified": false,
+        "isBlueVerified": false,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/2005744505840910336/dVpz2BJ6_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1455937224613187587/1767911864",
+        "description": "20 | Genshin and Wuwa player. | AR58, Union level 77",
+        "location": "TheNewMoon, Xilonen\u2019sworkshop",
+        "followers": 902,
+        "following": 818,
+        "status": "",
+        "canDm": false,
+        "canMediaTag": true,
+        "createdAt": "Wed Nov 03 16:37:48 +0000 2021",
+        "entities": {
+          "description": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 1811,
+        "statusesCount": 8693,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2008668385438298209"
+        ],
+        "profile_bio": {
+          "description": "20 | Genshin and Wuwa player. | AR58, Union level 77",
+          "entities": {
+            "description": {}
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false,
+              "source_user": {
+                "user_results": {
+                  "rest_id": "1877752808365301760",
+                  "result": {
+                    "__typename": "User",
+                    "action_counts": {
+                      "favorites_count": 1055
+                    },
+                    "avatar": {
+                      "image_url": "https://pbs.twimg.com/profile_images/2008818818567823361/HH3bzt_X_normal.jpg"
+                    },
+                    "banner": {
+                      "image_url": "https://pbs.twimg.com/profile_banners/1877752808365301760/1736770703"
+                    },
+                    "core": {
+                      "created_at": "Fri Jan 10 16:22:25 +0000 2025",
+                      "name": "\ud83e\udebd",
+                      "screen_name": "flinsual"
+                    },
+                    "dm_permissions": {
+                      "can_dm": false
+                    },
+                    "exclusive_tweet_following": false,
+                    "identity_profile_labels_highlighted_label": {},
+                    "location": {
+                      "location": "any, 20"
+                    },
+                    "media_permissions": {
+                      "can_media_tag": false
+                    },
+                    "notifications_settings": {},
+                    "pinned_items": {
+                      "tweet_ids_str": [
+                        "2007041989678973241"
+                      ]
+                    },
+                    "privacy": {},
+                    "private_super_following": false,
+                    "profile_bio": {
+                      "description": "welcome home moon goddess",
+                      "entities": {
+                        "description": {}
+                      },
+                      "withheld_in_countries": []
+                    },
+                    "profile_metadata": {
+                      "profile_interstitial_type": "",
+                      "profile_link_color": "1DA1F2"
+                    },
+                    "profile_translation": {
+                      "translator_type_enum": "None"
+                    },
+                    "properties": {
+                      "has_extended_profile": false
+                    },
+                    "relationship_counts": {
+                      "followers": 229,
+                      "following": 88
+                    },
+                    "relationship_perspectives": {},
+                    "rest_id": "1877752808365301760",
+                    "super_follow_eligible": false,
+                    "super_followed_by": false,
+                    "super_following": false,
+                    "tweet_counts": {
+                      "media_tweets": 725,
+                      "tweets": 1365
+                    },
+                    "website": {
+                      "url": ""
+                    },
+                    "verification": {
+                      "is_blue_verified": false
+                    }
+                  }
+                }
+              }
+            },
+            "display_url": "pic.twitter.com/nxGlqqAMwJ",
+            "expanded_url": "https://x.com/flinsual/status/1981208950663237723/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "1981208814255734784",
+            "indices": [
+              105,
+              128
+            ],
+            "media_key": "13_1981208814255734784",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARt+qutvlgAAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG36q62+WAAAAAA==",
+                "media_key": "13_1981208814255734784"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/1981208814255734784/img/ZyCdd9XLMxGNw9GA.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 720,
+              "width": 1274
+            },
+            "sizes": {
+              "large": {
+                "h": 720,
+                "w": 1274
+              }
+            },
+            "source_status_id_str": "1981208950663237723",
+            "source_user_id_str": "1877752808365301760",
+            "type": "video",
+            "url": "https://t.co/nxGlqqAMwJ",
+            "video_info": {
+              "aspect_ratio": [
+                637,
+                360
+              ],
+              "duration_millis": 50113,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/1981208814255734784/pl/g_02feQK7ZrelX7N.m3u8?tag=21&v=41d"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1981208814255734784/vid/avc1/476x270/rR_M2QhJd9r_hM6Z.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1981208814255734784/vid/avc1/636x360/5eDZoBi9IUnrh9ot.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/1981208814255734784/vid/avc1/1274x720/YCdc-w4H3LQ3Kppy.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": true,
+      "isConversationControlled": false,
+      "quoted_tweet": {
+        "type": "tweet",
+        "id": "2009283622130393280",
+        "url": "https://x.com/Zuku_715/status/2009283622130393280",
+        "twitterUrl": "https://twitter.com/Zuku_715/status/2009283622130393280",
+        "text": "@TriggerDrex @explaninglilnax god you're completely missing the point. HYV intentionally made traveller and columbina very close and justified it with lore, and that is exactly what waifu bait is.",
+        "source": "",
+        "retweetCount": 0,
+        "replyCount": 12,
+        "likeCount": 8,
+        "quoteCount": 9,
+        "viewCount": 42310,
+        "createdAt": "Thu Jan 08 15:18:40 +0000 2026",
+        "lang": "en",
+        "bookmarkCount": 1,
+        "isReply": true,
+        "inReplyToId": "2009282540561957229",
+        "conversationId": "2009206180875284768",
+        "displayTextRange": [
+          30,
+          196
+        ],
+        "inReplyToUserId": "",
+        "inReplyToUsername": "",
+        "isPinned": false,
+        "author": {
+          "type": "user",
+          "userName": "Zuku_715",
+          "url": "https://x.com/Zuku_715",
+          "twitterUrl": "https://twitter.com/Zuku_715",
+          "id": "1155877673798897669",
+          "name": "Zuku",
+          "isVerified": false,
+          "isBlueVerified": false,
+          "verifiedType": null,
+          "profilePicture": "https://pbs.twimg.com/profile_images/2007875621355991040/xoI8rsiN_normal.jpg",
+          "coverPicture": "https://pbs.twimg.com/profile_banners/1155877673798897669/1767635734",
+          "description": "AR 60 | Triple crown warrior (15) | Kinich & Gaming main | 19yr",
+          "location": "he/him",
+          "followers": 17,
+          "following": 43,
+          "status": "",
+          "canDm": false,
+          "canMediaTag": true,
+          "createdAt": "Mon Jul 29 16:28:07 +0000 2019",
+          "entities": {
+            "description": {}
+          },
+          "fastFollowersCount": 0,
+          "favouritesCount": 0,
+          "hasCustomTimelines": true,
+          "isTranslator": false,
+          "mediaCount": 55,
+          "statusesCount": 1584,
+          "withheldInCountries": [],
+          "affiliatesHighlightedLabel": {},
+          "possiblySensitive": false,
+          "pinnedTweetIds": [],
+          "profile_bio": {
+            "description": "AR 60 | Triple crown warrior (15) | Kinich & Gaming main | 19yr",
+            "entities": {
+              "description": {}
+            },
+            "withheld_in_countries": []
+          },
+          "isAutomated": false,
+          "automatedBy": null
+        },
+        "extendedEntities": {},
+        "card": null,
+        "place": {},
+        "entities": {
+          "user_mentions": [
+            {
+              "id_str": "1299390045141577729",
+              "indices": [
+                0,
+                12
+              ],
+              "name": "Get a job",
+              "screen_name": "TriggerDrex"
+            },
+            {
+              "id_str": "1455937224613187587",
+              "indices": [
+                13,
+                29
+              ],
+              "name": "nightskin is a stantwt reject",
+              "screen_name": "explaninglilnax"
+            }
+          ]
+        },
+        "isRetweet": false,
+        "isQuote": false,
+        "isConversationControlled": false,
+        "quoted_tweet": null,
+        "retweeted_tweet": null,
+        "isLimitedReply": false,
+        "communityInfo": null
+      },
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009208915209109743",
+      "url": "https://x.com/Civixplorer/status/2009208915209109743",
+      "twitterUrl": "https://twitter.com/Civixplorer/status/2009208915209109743",
+      "text": "The spread of Christianity. https://t.co/sVeTsjhvY3",
+      "source": "",
+      "retweetCount": 632,
+      "replyCount": 125,
+      "likeCount": 4369,
+      "quoteCount": 66,
+      "viewCount": 572684,
+      "createdAt": "Thu Jan 08 10:21:49 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 1698,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009208915209109743",
+      "displayTextRange": [
+        0,
+        27
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "Civixplorer",
+        "url": "https://x.com/Civixplorer",
+        "twitterUrl": "https://twitter.com/Civixplorer",
+        "id": "1313414531746598912",
+        "name": "Civixplorer",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1691780497334992896/WkkxfUkd_normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1313414531746598912/1692124695",
+        "description": "\ud835\udc13\ud835\udc21\ud835\udc1e \ud835\udc1e\ud835\udc32\ud835\udc1e \ud835\udc28\ud835\udc1f \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc30\ud835\udc28\ud835\udc2b\ud835\udc25\ud835\udc1d.\n\n\ud83d\uddfa\ufe0f Get your 3D relief map (\ud835\udfed\ud835\udfec% \ud835\uddfc\ud835\uddf3\ud835\uddf3) \u2192 https://t.co/ex7aoE8Ktz",
+        "location": "Keep exploring \u2192",
+        "followers": 66446,
+        "following": 693,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Tue Oct 06 09:43:30 +0000 2020",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "3dmap.cc/coupon_civixpl\u2026",
+                "expanded_url": "http://www.3dmap.cc/coupon_civixplorer",
+                "indices": [
+                  61,
+                  84
+                ],
+                "url": "https://t.co/ex7aoE8Ktz"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "civixplorer.com",
+                "expanded_url": "http://civixplorer.com",
+                "indices": [
+                  0,
+                  23
+                ],
+                "url": "https://t.co/SdD5RzvZwD"
+              }
+            ]
+          }
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 17734,
+        "statusesCount": 30976,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "2009070548958281940"
+        ],
+        "profile_bio": {
+          "description": "\ud835\udc13\ud835\udc21\ud835\udc1e \ud835\udc1e\ud835\udc32\ud835\udc1e \ud835\udc28\ud835\udc1f \ud835\udc2d\ud835\udc21\ud835\udc1e \ud835\udc30\ud835\udc28\ud835\udc2b\ud835\udc25\ud835\udc1d.\n\n\ud83d\uddfa\ufe0f Get your 3D relief map (\ud835\udfed\ud835\udfec% \ud835\uddfc\ud835\uddf3\ud835\uddf3) \u2192 https://t.co/ex7aoE8Ktz",
+          "entities": {
+            "description": {
+              "urls": [
+                {
+                  "display_url": "3dmap.cc/coupon_civixpl\u2026",
+                  "expanded_url": "http://www.3dmap.cc/coupon_civixplorer",
+                  "indices": [
+                    61,
+                    84
+                  ],
+                  "url": "https://t.co/ex7aoE8Ktz"
+                }
+              ]
+            },
+            "url": {
+              "urls": [
+                {
+                  "display_url": "civixplorer.com",
+                  "expanded_url": "http://civixplorer.com",
+                  "indices": [
+                    0,
+                    23
+                  ],
+                  "url": "https://t.co/SdD5RzvZwD"
+                }
+              ]
+            }
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.twitter.com/sVeTsjhvY3",
+            "expanded_url": "https://twitter.com/Civixplorer/status/2009208915209109743/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2009208705766551552",
+            "indices": [
+              28,
+              51
+            ],
+            "media_key": "13_2009208705766551552",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARviJKwy1nAAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG+IkrDLWcAAAAA==",
+                "media_key": "13_2009208705766551552"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2009208705766551552/img/HMQznaw9rdxkFfna.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 488,
+              "width": 884
+            },
+            "sizes": {
+              "large": {
+                "h": 488,
+                "w": 884
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/sVeTsjhvY3",
+            "video_info": {
+              "aspect_ratio": [
+                221,
+                122
+              ],
+              "duration_millis": 45278,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2009208705766551552/pl/2RJCyfVbkCrK2bU0.m3u8?tag=21&v=cfc"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009208705766551552/vid/avc1/488x270/aiiNRgCNUwywGKyI.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009208705766551552/vid/avc1/652x360/XvZg8A4UMHt56Jbz.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009208705766551552/vid/avc1/884x488/nW1A3837UBrI8TQW.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": false,
+      "isConversationControlled": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009302787557929337",
+      "url": "https://x.com/DistressDark/status/2009302787557929337",
+      "twitterUrl": "https://twitter.com/DistressDark/status/2009302787557929337",
+      "text": "https://t.co/ogQ189ffei",
+      "source": "",
+      "retweetCount": 538,
+      "replyCount": 50,
+      "likeCount": 7934,
+      "quoteCount": 14,
+      "viewCount": 274310,
+      "createdAt": "Thu Jan 08 16:34:50 +0000 2026",
+      "lang": "zxx",
+      "bookmarkCount": 1034,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009302787557929337",
+      "displayTextRange": [
+        0,
+        0
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "DistressDark",
+        "url": "https://x.com/DistressDark",
+        "twitterUrl": "https://twitter.com/DistressDark",
+        "id": "1513865531027300358",
+        "name": "Unhinged",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1933405170202808320/Jfa4R-k__normal.jpg",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1513865531027300358/1767061957",
+        "description": "Somewhat crazy or unhinged posts/memes. Will post other random memes too.",
+        "location": "America ",
+        "followers": 88242,
+        "following": 100,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": true,
+        "createdAt": "Tue Apr 12 13:04:21 +0000 2022",
+        "entities": {
+          "description": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 1778,
+        "statusesCount": 2003,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [],
+        "profile_bio": {
+          "description": "Somewhat crazy or unhinged posts/memes. Will post other random memes too.",
+          "entities": {
+            "description": {}
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "allow_download_status": {
+              "allow_download": true
+            },
+            "display_url": "pic.twitter.com/ogQ189ffei",
+            "expanded_url": "https://twitter.com/DistressDark/status/2009302787557929337/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2009302650525765632",
+            "indices": [
+              0,
+              23
+            ],
+            "media_key": "13_2009302650525765632",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvieh1q1tAAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG+J6HWrW0AAAAA==",
+                "media_key": "13_2009302650525765632"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2009302650525765632/img/UrxVBha14tVaFK2Z.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 880,
+              "width": 886
+            },
+            "sizes": {
+              "large": {
+                "h": 880,
+                "w": 886
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/ogQ189ffei",
+            "video_info": {
+              "aspect_ratio": [
+                443,
+                440
+              ],
+              "duration_millis": 59931,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2009302650525765632/pl/T2taCWRNvQMpH4ux.m3u8?tag=21&v=65f"
+                },
+                {
+                  "bitrate": 256000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009302650525765632/vid/avc1/270x270/GfqyorTQCJmRYmqY.mp4?tag=21"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009302650525765632/vid/avc1/362x360/mFj-H5usAUIGfPAQ.mp4?tag=21"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009302650525765632/vid/avc1/724x720/kzv-IUuz3v66jXUg.mp4?tag=21"
+                },
+                {
+                  "bitrate": 10368000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009302650525765632/vid/avc1/886x880/ZeBnGcYG8KFEc1AY.mp4?tag=21"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": false,
+      "isConversationControlled": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    },
+    {
+      "type": "tweet",
+      "id": "2009233630439121069",
+      "url": "https://x.com/Mericamemed/status/2009233630439121069",
+      "twitterUrl": "https://twitter.com/Mericamemed/status/2009233630439121069",
+      "text": "Give that man a raise immediately https://t.co/pFC6HyP7q0",
+      "source": "",
+      "retweetCount": 3191,
+      "replyCount": 356,
+      "likeCount": 54955,
+      "quoteCount": 146,
+      "viewCount": 5026947,
+      "createdAt": "Thu Jan 08 12:00:01 +0000 2026",
+      "lang": "en",
+      "bookmarkCount": 6918,
+      "isReply": false,
+      "inReplyToId": "",
+      "conversationId": "2009233630439121069",
+      "displayTextRange": [
+        0,
+        33
+      ],
+      "inReplyToUserId": "",
+      "inReplyToUsername": "",
+      "isPinned": false,
+      "author": {
+        "type": "user",
+        "userName": "Mericamemed",
+        "url": "https://x.com/Mericamemed",
+        "twitterUrl": "https://twitter.com/Mericamemed",
+        "id": "1679606045461577728",
+        "name": "MERICA MEMED",
+        "isVerified": false,
+        "isBlueVerified": true,
+        "verifiedType": null,
+        "profilePicture": "https://pbs.twimg.com/profile_images/1710485897563566081/mWy3bWZo_normal.png",
+        "coverPicture": "https://pbs.twimg.com/profile_banners/1679606045461577728/1727966762",
+        "description": "Posting funny memes to battle tyranny. Champion of liberty & individual rights. Fighting govt overreach for personal freedom. MERICA! \ud83e\udd85\ud83c\uddfa\ud83c\uddf8",
+        "location": "Virginia",
+        "followers": 297102,
+        "following": 742,
+        "status": "",
+        "canDm": true,
+        "canMediaTag": false,
+        "createdAt": "Thu Jul 13 21:37:53 +0000 2023",
+        "entities": {
+          "description": {}
+        },
+        "fastFollowersCount": 0,
+        "favouritesCount": 0,
+        "hasCustomTimelines": true,
+        "isTranslator": false,
+        "mediaCount": 5403,
+        "statusesCount": 6641,
+        "withheldInCountries": [],
+        "affiliatesHighlightedLabel": {},
+        "possiblySensitive": false,
+        "pinnedTweetIds": [
+          "1993548966836027692"
+        ],
+        "profile_bio": {
+          "description": "Posting funny memes to battle tyranny. Champion of liberty & individual rights. Fighting govt overreach for personal freedom. MERICA! \ud83e\udd85\ud83c\uddfa\ud83c\uddf8",
+          "entities": {
+            "description": {}
+          },
+          "withheld_in_countries": []
+        },
+        "isAutomated": false,
+        "automatedBy": null
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "additional_media_info": {
+              "monetizable": false
+            },
+            "display_url": "pic.twitter.com/pFC6HyP7q0",
+            "expanded_url": "https://twitter.com/Mericamemed/status/2009233630439121069/video/1",
+            "ext_media_availability": {
+              "status": "Available"
+            },
+            "id_str": "2009122886045356032",
+            "indices": [
+              34,
+              57
+            ],
+            "media_key": "13_2009122886045356032",
+            "media_results": {
+              "id": "QXBpTWVkaWFSZXN1bHRzOgwABAoAARvh1p6811AAAAA=",
+              "result": {
+                "__typename": "ApiMedia",
+                "id": "QXBpTWVkaWE6DAAECgABG+HWnrzXUAAAAA==",
+                "media_key": "13_2009122886045356032"
+              }
+            },
+            "media_url_https": "https://pbs.twimg.com/amplify_video_thumb/2009122886045356032/img/omMPh7KbSDS6A_6M.jpg",
+            "original_info": {
+              "focus_rects": [],
+              "height": 690,
+              "width": 720
+            },
+            "sizes": {
+              "large": {
+                "h": 690,
+                "w": 720
+              }
+            },
+            "type": "video",
+            "url": "https://t.co/pFC6HyP7q0",
+            "video_info": {
+              "aspect_ratio": [
+                24,
+                23
+              ],
+              "duration_millis": 33033,
+              "variants": [
+                {
+                  "content_type": "application/x-mpegURL",
+                  "url": "https://video.twimg.com/amplify_video/2009122886045356032/pl/fKeHxFIJEU1AxTYe.m3u8?tag=16&v=e33"
+                },
+                {
+                  "bitrate": 288000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009122886045356032/vid/avc1/280x270/wUBtauRNztlSx_lY.mp4?tag=16"
+                },
+                {
+                  "bitrate": 832000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009122886045356032/vid/avc1/374x360/rT8nkrLdv1OX9Ypf.mp4?tag=16"
+                },
+                {
+                  "bitrate": 2176000,
+                  "content_type": "video/mp4",
+                  "url": "https://video.twimg.com/amplify_video/2009122886045356032/vid/avc1/720x690/gAzgNCbJ5PNmsCVl.mp4?tag=16"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "card": null,
+      "place": {},
+      "entities": {},
+      "isRetweet": false,
+      "isQuote": false,
+      "isConversationControlled": false,
+      "quoted_tweet": null,
+      "retweeted_tweet": null,
+      "isLimitedReply": false,
+      "communityInfo": null
+    }
+  ],
+  "status": "success",
+  "msg": "success",
+  "code": 0
+}

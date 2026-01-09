@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Deepfake Defense: Forensic Lab",
+  "version": "2.0",
+  "description": "Offline local video analysis using WebAssembly.",
+  "permissions": ["activeTab"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Open Forensic Lab"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "models/*.onnx",
+        "lib/*.wasm",
+        "lib/*.js"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'; worker-src 'none';"
+  }
+}

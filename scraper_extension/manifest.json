@@ -1,0 +1,38 @@
+{
+    "manifest_version": 3,
+    "name": "X Video Collector (Debug Mode)",
+    "version": "4.0",
+    "description": "Collects Video IDs. Red border = Detected. Green border = Saved.",
+    "permissions": ["storage", "downloads"],
+    "action": {
+    "default_popup": "popup.html",
+    "default_title": "View Collected IDs"
+    },
+    "background": {
+    "service_worker": "background.js"
+    },
+    "content_scripts": [
+    {
+        "matches": ["https://twitter.com/*", "https://x.com/*"],
+        "js": ["content.js", "libs/ort.min.js"],
+        "run_at": "document_idle"
+    }
+    ],
+    "web_accessible_resources": [{
+    "resources": [
+        "deepfake_temporal_20_nondynamo.onnx",
+        "worker.js",
+        "libs/ort.min.js",
+        "libs/ort-wasm-simd-threaded.wasm",
+        "libs/ort-wasm-simd-threaded.mjs",
+        "libs/ort-wasm-simd-threaded.jsep.mjs",
+        "libs/ort-wasm-simd-threaded.jsep.wasm"
+    ],
+    "matches": ["<all_urls>"]
+    }],
+    "host_permissions": [
+        "https://api.twitterapi.io/*", 
+        "https://twitter.com/*", 
+        "https://x.com/*"
+    ]
+}

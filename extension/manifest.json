@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "DeepFX",
+  "version": "1.0",
+  "permissions": ["activeTab", "storage"], 
+  "host_permissions": [
+    "https://twitterapi.io/*", 
+    "https://*.twimg.com/*",
+    "https://api.twitterapi.io/*"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["deepfake_int8.onnx", "audio_deepfake.onnx", "ort-wasm.wasm", "ort-wasm-simd.wasm"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
